@@ -1,0 +1,8 @@
+# Ignore personal CVs, archives, and temporary files
+Wael_*.pdf
+*.zip
+__pycache__/
+*.pyc
+~$*
+.DS_Store
+Thumbs.db
